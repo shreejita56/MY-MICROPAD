@@ -56,6 +56,33 @@ Still I didn't connected the gnd and 5V supply routs because I will be using fil
 
 <br>
 
+## November 20  -   3.5 hour
+###  Making the CAD
+
+SO First I imported the Step file of the PCB onto Fusion for reference then I sketched the holes for connection <br> <img width="966" height="656" alt="image" src="https://github.com/user-attachments/assets/ed0f02bc-758d-460f-a197-0e7c52f9a5fa" />
+<br> after that I sketch the PCB outline with some relief space <br><img width="612" height="486" alt="image" src="https://github.com/user-attachments/assets/5056a3ae-8aba-4a4b-92a1-0c4c3e28ec28" />
+ <br> after that I added a boundary size for the PCB which was 5mm  <br> <img width="595" height="515" alt="image" src="https://github.com/user-attachments/assets/fb7665d3-eb9c-4d9c-961f-560877e594db" />
+<br>then I sketched the Connectors holes onto the boundry as well  and this is how it looks <br> <img width="675" height="506" alt="image" src="https://github.com/user-attachments/assets/5af301e1-3412-4a17-b94b-4dd3fa2e9af7" />
+<br>and after that I moved to make the real Base CAD . For that first I extruded the base downwards and then extruded the boundary upward so to create a  space for the pcb to set in <br> <img width="896" height="673" alt="image" src="https://github.com/user-attachments/assets/553d3a2b-34a6-4199-859e-3c422f122304" />
+<br>. then I sketched a box on the front side to the CAD <br> <img width="620" height="612" alt="image" src="https://github.com/user-attachments/assets/d1b1de53-3118-4478-83db-43897a399b68" />
+<br> .So that we could make a cut for the xiao . SO that we could connect the USB-C to it  <br> <img width="781" height="657" alt="image" src="https://github.com/user-attachments/assets/96d7449e-2feb-46a5-9fb3-ece1681095f1" />
+<br>
+then after that I wanted the Micropad to be slant at an angle So I sketched the slant angle onto the side view <br><img width="942" height="613" alt="image" src="https://github.com/user-attachments/assets/b4bd2e61-e0c4-4dbf-ac15-fc376cb1b3a5" />
+ <br>and made a cut onto the base<br> <img width="810" height="620" alt="image" src="https://github.com/user-attachments/assets/8cc7bb52-19e0-4460-aa9b-eb102500f656" />
+<br> after that I added connector holes to the CAD for the PCB to connect in <br><img width="681" height="532" alt="image" src="https://github.com/user-attachments/assets/45c6fe68-61a3-4fec-b06f-e3da88436853" />
+<br>. then I made the Sketch for the top layer of the CAD <br><img width="725" height="591" alt="image" src="https://github.com/user-attachments/assets/940296af-5197-4770-9990-bf37b4b7171d" />
+<br>
+then extruded it and made it place accordingly then this is how it looks <br> <img width="740" height="621" alt="image" src="https://github.com/user-attachments/assets/be4f684d-b519-4dc4-9701-2095d43cd2a4" />
+<br>after that I polished the Micropad  . First I rouded all the edges and the alligned everthing well and this is how it looks
+
+<br><img width="355" height="456" alt="image" src="https://github.com/user-attachments/assets/a9888c18-664a-434f-bdb9-85d63f73d43b" />
+<br><img width="891" height="648" alt="image" src="https://github.com/user-attachments/assets/94bd9e6e-fb29-47a9-bf70-49daf267f2c0" />
+
+<br><img width="658" height="527" alt="image" src="https://github.com/user-attachments/assets/2575cd69-68ae-4bac-be5a-2162e1060a43" />
+<br>
+
+
 
 <br><br>
+
 
