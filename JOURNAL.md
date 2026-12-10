@@ -89,4 +89,10 @@ So I organized all the files and uploaded it onto the GitHub then after that I m
 <br> <img width="1290" height="1013" alt="image" src="https://github.com/user-attachments/assets/9ace40de-f810-4c46-b5ed-20ab239af155" />
 <br>
 
-
+### MADE THE SCHEMATICS  -   3.0 hour
+### MAKING THE PCB LAYOUT -   2.5 hour
+### Routing the PCB - 3.5 hour
+###  Routing 2 and solving the errors / DRC the board - 1.75 hour 
+###  Making the CAD - 3.5 hour 
+###  Finalized the GitHub - 0.75 
+### Total - 15 hour
