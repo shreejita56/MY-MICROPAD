@@ -22,6 +22,24 @@ So I updated the PCB layout then I stated Placing the Switch in the Particulate 
 <br><img width="867" height="557" alt="image" src="https://github.com/user-attachments/assets/340793c8-8c1b-4473-89b7-db4a38b795a3" />
 <br>
 
+## November 27  -   3.5 hour
+### Routing the PCB
+
+So After that I started up with routing the PCB first I started up routing the Colums of the Switch Matric<br> <img width="615" height="612" alt="image" src="https://github.com/user-attachments/assets/4f40f677-47b2-4d2d-910a-121a084a5920" />
+<br>then after that I routed the Diodes to the Switch <br><img width="590" height="195" alt="image" src="https://github.com/user-attachments/assets/38f58991-0394-492e-b085-d55374ac31a0" />
+<br> then after that I routed the Rows of the Matrix <br> <img width="1023" height="360" alt="image" src="https://github.com/user-attachments/assets/c7e5d6ed-ae71-4015-9f87-7f7787cbf105" />
+<br> . I had to use vias in some places and I tried to keep the Routs as clean as possible <br><img width="1103" height="430" alt="image" src="https://github.com/user-attachments/assets/8b9b7d99-51ca-4abc-aff1-a3b8628b058d" />
+ <br>then after that I started routing the LEDs rows  Data pins <br><img width="1106" height="571" alt="image" src="https://github.com/user-attachments/assets/45723c59-e551-4f71-b3d7-a5cd65d3cbe6" />
+<br> again in some places I had to use via 
+and after that I routed the columns of the leds data rout  <br><img width="1097" height="562" alt="image" src="https://github.com/user-attachments/assets/fe5a55ca-2c51-4e57-adea-549676f0f98f" />
+ <br>. I had some issue with the schematics in between that I solved. So this is how the board looks  right now <br> <img width="1016" height="747" alt="image" src="https://github.com/user-attachments/assets/4d012120-df1a-4fbf-8372-84dd790a2ef7" />
+<br>then I started routing the Rows and columns connection to the MCU and this is how it looks 
+<br><img width="780" height="678" alt="image" src="https://github.com/user-attachments/assets/70887bae-6835-4f61-bd8c-468d55066210" />
+ <br> then I routed the LED connection again to kepp the routs clean I used vias in some places after that at the end I routed all the connections of Rotor encoder to the MCU <br> <img width="1170" height="467" alt="image" src="https://github.com/user-attachments/assets/cc674e3e-f278-49cd-9cf7-f2a94caaee97" />
+<br>and this is how it looks at the final  <br> <img width="740" height="562" alt="image" src="https://github.com/user-attachments/assets/3382c8a9-d550-4426-9765-499e38fa4f27" />
+<br>
+
+
 
 
 <br><br>
