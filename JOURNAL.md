@@ -1,4 +1,4 @@
-## November 26  -   3.0 hour
+## November 18  -   3.0 hour
 ### MADE THE SCHEMATICS 
 
 So I started with making the schematics for the for the Micropad . First I downloaded the footprint and symbol for 
@@ -9,7 +9,7 @@ hot swappable switches and integrated it to kicad then I added the Switch and ad
 <br><img width="1181" height="486" alt="image" src="https://github.com/user-attachments/assets/44e5d7c3-88cc-4af1-a39f-2f1cfa895096" />
 <br>
 
-## November 26  -   2.5 hour
+## November  18 -   2.5 hour
 ### MAKING THE PCB LAYOUT
 So I updated the PCB layout then I stated Placing the Switch in the Particulate matrix structure . I made sure that switches are alligned properly<br> <img width="765" height="413" alt="image" src="https://github.com/user-attachments/assets/853cf848-b25e-40aa-804c-2aaf2ceb76c7" />
 <br>  then I added the Diodes near to the switches they are connected to . I placed them in a way that It turn out to be easy for us to rout<br> <img width="842" height="472" alt="image" src="https://github.com/user-attachments/assets/4dc425dc-e7b1-49a3-afe1-e1555a23e07c" />
@@ -22,7 +22,7 @@ So I updated the PCB layout then I stated Placing the Switch in the Particulate 
 <br><img width="867" height="557" alt="image" src="https://github.com/user-attachments/assets/340793c8-8c1b-4473-89b7-db4a38b795a3" />
 <br>
 
-## November 27  -   3.5 hour
+## November 19  -   3.5 hour
 ### Routing the PCB
 
 So After that I started up with routing the PCB first I started up routing the Colums of the Switch Matric<br> <img width="615" height="612" alt="image" src="https://github.com/user-attachments/assets/4f40f677-47b2-4d2d-910a-121a084a5920" />
@@ -39,7 +39,22 @@ and after that I routed the columns of the leds data rout  <br><img width="1097"
 <br>and this is how it looks at the final  <br> <img width="740" height="562" alt="image" src="https://github.com/user-attachments/assets/3382c8a9-d550-4426-9765-499e38fa4f27" />
 <br>
 
+## November 19  -   1.75 hour
+###  Routing 2 and solving the errors / DRC the board
 
+Still I didn't connected the gnd and 5V supply routs because I will be using fill zone for that the top layer fill zone is GND and the bottom layer fill zone is 5V . then I updated the PCB and here is how it looks  <br> <img width="825" height="642" alt="image" src="https://github.com/user-attachments/assets/817302c0-10ee-466d-a397-ee1d3b8e020d" />
+<br>after  that I saw many disconnections . So I started solving all the errors one by one many of the errors was for gnd disconnection onto leds <br> <img width="1038" height="757" alt="image" src="https://github.com/user-attachments/assets/eb434aaa-c695-4905-a3b3-8e0610d3b980" />
+<br> . So I added vias onto each led gnd connection<br> <img width="210" height="106" alt="image" src="https://github.com/user-attachments/assets/b98b6b5e-cab9-4311-b3cb-3b26122da614" />
+<br>
+ then this is how the board looks <br> <img width="827" height="617" alt="image" src="https://github.com/user-attachments/assets/3805426b-11c2-4790-8da4-95a705fb99b0" />
+<br>
+ after all that then I DRC the board and still there was one disconnection <br><img width="462" height="223" alt="image" src="https://github.com/user-attachments/assets/2bff96c6-a774-465e-8cab-961f4b14e5e9" />
+<br> so I solved that and this is the final look of the PCB
+
+<br><img width="802" height="642" alt="image" src="https://github.com/user-attachments/assets/e4708b26-c2ba-4402-8a18-8e05c2832bcb" />
+<br><img width="755" height="552" alt="image" src="https://github.com/user-attachments/assets/22c059a5-d920-4a2e-8196-7a47a01f818e" />
+
+<br>
 
 
 <br><br>
