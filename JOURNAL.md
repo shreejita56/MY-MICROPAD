@@ -81,8 +81,12 @@ then extruded it and made it place accordingly then this is how it looks <br> <i
 <br><img width="658" height="527" alt="image" src="https://github.com/user-attachments/assets/2575cd69-68ae-4bac-be5a-2162e1060a43" />
 <br>
 
+## November 20  -   0.75 hour
+###  Finalized the GitHub
 
+So I organized all the files and uploaded it onto the GitHub then after that I made the BOM for the Micropad and then made a the Readme for it . Ya that was all and with this the projects comes to an end 
 
-<br><br>
+<br> <img width="1290" height="1013" alt="image" src="https://github.com/user-attachments/assets/9ace40de-f810-4c46-b5ed-20ab239af155" />
+<br>
 
 
